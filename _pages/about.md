@@ -29,7 +29,7 @@ My long-term research goal is to develop **generalizable robot manipulation syst
 ## What I Build
 
 - **Real-world data pipelines**  
-  Systems that produce training data for imitation learning and VLA policies, including automated demonstration collection on Boston Dynamics Spot using AprilTag-based localization instead of teleoperation, VLM auto-labeling, and curation of noisy teleoperation data by analyzing robot states and actions to identify grasp events and isolate clean demonstrations.
+  Systems that produce training data for imitation learning and VLA policies, including automated demonstration collection on Boston Dynamics Spot using AprilTag-based localization instead of teleoperation, VLM auto-labeling, and curation of noisy teleoperation data by analyzing robot states and actions to identify flawed grasps and isolate clean demonstrations, aiming to raise VLA policies' success rates.
 
 - **Perception systems on robot hardware**  
   Vision pipelines built on foundation models such as DINOv2 and SAM2 for policy learning on Spot, and real-time object detection deployed on NVIDIA Jetson Thor within a ROS 2 stack.

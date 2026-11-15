@@ -91,7 +91,7 @@ Presentations
 Experience
 ======
 * **Robotics Software Engineering Intern**, [AgRobotics](https://agrobotics.com/) \| *10.2026 - Present*
-  * Working on perception and VLA training data for a dual-arm strawberry harvesting robot.
+  * Worked on perception and VLA training data for a dual-arm strawberry harvesting robot.
   * Improved strawberry detection recall by 145%, tracing the bottleneck to label noise rather than model capacity and building a VLM auto-labeling pipeline to regenerate the training set.
   * Deployed the strawberry detector on NVIDIA Jetson Thor as an ONNX model integrated with the ZED stereo camera ROS 2 pipeline, meeting the real-time budget required for in-furrow operation.
   * Curated teleoperation data to increase the success rate of the VLA manipulation policy, analyzing episodes to identify repeated grasp attempts, irregular closures, and failed grasps, then developing a gripper-signal filter to remove them.
