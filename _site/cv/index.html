@@ -269,7 +269,7 @@
 
 <h1 id="skills">Skills</h1>
 <ul>
-  <li><strong>Robot Learning:</strong> Data-Efficient Imitation Learning, Vision-Based Manipulation, Robot Perception</li>
+  <li><strong>Robot Learning:</strong> Data-Efficient Imitation Learning, Vision-Based Manipulation, Robot Perception, VLA Data Curation</li>
   <li><strong>Robotics Engineering:</strong> SLAM, Motion Planning, State Estimation, Embedded Systems</li>
   <li><strong>Programming Languages:</strong> Python, C++, C, JavaScript</li>
   <li><strong>Software &amp; Tools:</strong> PyTorch, ROS 1/2, TensorRT, ONNX, Gazebo, OpenCV, Qt, Git, Docker, SolidWorks</li>
@@ -343,7 +343,9 @@
     <ul>
       <li>Working on perception and VLA training data for a dual-arm strawberry harvesting robot.</li>
       <li>Improved strawberry detection recall by 145%, tracing the bottleneck to label noise rather than model capacity and building a VLM auto-labeling pipeline to regenerate the training set.</li>
-      <li>Deployed the detector on NVIDIA Jetson Thor as an ONNX model integrated with the ZED stereo camera ROS 2 pipeline, meeting the real-time budget required for in-furrow operation.</li>
+      <li>Deployed the strawberry detector on NVIDIA Jetson Thor as an ONNX model integrated with the ZED stereo camera ROS 2 pipeline, meeting the real-time budget required for in-furrow operation.</li>
+      <li>Curated teleoperation data to increase the success rate of the VLA manipulation policy, analyzing episodes to identify repeated grasp attempts, irregular closures, and failed grasps, then developing a gripper-signal filter to remove them.</li>
+      <li>Trained a TCN pick-moment detector to trim demonstrations and shorten policy rollouts, sweeping 25 inputs to find that end-effector tracking error, a proxy for unsensed force, cuts timing misses by 52% over a no-signal baseline.</li>
     </ul>
   </li>
   <li><strong>Graduate Researcher</strong>, University of Minnesota | <em>09.2024 - 08.2026</em>
@@ -353,7 +355,7 @@
       <li>First-authored <a href="https://rpm-lab-umn.github.io/category-level-last-meter-nav/">RA-L paper (2026)</a> on category-level last-meter navigation for mobile manipulation, achieving 89.42% success on unseen instances by training goal-conditioned imitation learning policies on multi-view RGB demonstrations from a single object instance, generalizing across the entire category.</li>
       <li>Designed the policy architecture with a frozen DINOv2 vision encoder, language-driven SAM2 segmentation, and a score-matrix decoder that captures spatial correlation between current and goal observations for action prediction.</li>
       <li>Engineered an automated data collection pipeline using AprilTag-based localization to generate expert trajectories, eliminating manual teleoperation for behavior cloning.</li>
-      <li>Accelerated real-world robot learning research by designing and implementing <a href="https://github.com/BenTzuHsien/SpotStack">SpotStack</a>, a modular software library for perception integration, data collection, and policy deployment on Boston Dynamics Spot.</li>
+      <li>Developed <a href="https://github.com/BenTzuHsien/SpotStack">SpotStack</a>, a modular software library wrapping the Spot SDK for perception integration, data collection, and policy deployment on Boston Dynamics Spot.</li>
       <li>Built <a href="https://github.com/BenTzuHsien/sentmap-implementation">semantic topological mapping pipelines</a> with vision-language foundation models for semantic-aware navigation and downstream manipulation on Boston Dynamics Spot.</li>
     </ul>
   </li>
@@ -361,7 +363,7 @@
     <ul>
       <li>Course: <em>CSCI 5551 Introduction to Intelligent Robotic Systems</em></li>
       <li>Designed and engineered a 10-stage real-robot manipulation curriculum on a 6-DoF Lite6 arm and ZED 2i stereo camera, covering arm kinematics, frame transforms, and perception-to-manipulation learning.</li>
-      <li>Enabled rapid development of vision-based manipulation pipelines by building reusable software infrastructure, including AprilTag-based camera-to-robot calibration, grasp primitives, and camera wrapper APIs.</li>
+      <li>Built reusable software infrastructure for rapid development of vision-based manipulation pipelines, including AprilTag-based camera-to-robot calibration, grasp primitives, and camera wrapper APIs.</li>
       <li>Implemented reference solutions for zero-shot target selection and 6D object pose estimation using SAM-based segmentation and oriented bounding box fitting on point clouds.</li>
       <li>Improved usability and reproducibility by authoring comprehensive 20-page <a href="/files/experiences/CSCI5551_Robot_Challenge.pdf">technical documentation</a> and <a href="https://github.com/BenTzuHsien/robot-manipulation-kit">starter templates</a>.</li>
     </ul>
@@ -402,7 +404,7 @@
   </li>
   <li><strong>Robotics Intern</strong>, Industrial Technology Research Institute | <em>11.2022 - 02.2023</em>
     <ul>
-      <li>Established an autonomous grinding production line for irregularly shaped water faucets by designing force-adaptive trajectories using a robot arm and a force feedback sensor.</li>
+      <li>Established an autonomous grinding production line for irregularly shaped water faucets by designing grinding trajectories for a robot arm, with a force feedback sensor maintaining constant contact force.</li>
       <li>Improved on-site calibration efficiency by developing a coordinate transformation algorithm for adaptive trajectory tuning.</li>
     </ul>
   </li>
@@ -472,7 +474,7 @@
 
 <div class="page__footer-copyright">
   &copy; 2026 Tzu-Hsien Lee, Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
-  Site last updated 2026-11-11
+  Site last updated 2026-11-15
 </div>
 
       </footer>

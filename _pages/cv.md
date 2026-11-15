@@ -19,7 +19,7 @@ Education
 
 Skills
 ======
-* **Robot Learning:** Data-Efficient Imitation Learning, Vision-Based Manipulation, Robot Perception
+* **Robot Learning:** Data-Efficient Imitation Learning, Vision-Based Manipulation, Robot Perception, VLA Data Curation
 * **Robotics Engineering:** SLAM, Motion Planning, State Estimation, Embedded Systems
 * **Programming Languages:** Python, C++, C, JavaScript
 * **Software & Tools:** PyTorch, ROS 1/2, TensorRT, ONNX, Gazebo, OpenCV, Qt, Git, Docker, SolidWorks
@@ -93,7 +93,9 @@ Experience
 * **Robotics Software Engineering Intern**, [AgRobotics](https://agrobotics.com/) \| *10.2026 - Present*
   * Working on perception and VLA training data for a dual-arm strawberry harvesting robot.
   * Improved strawberry detection recall by 145%, tracing the bottleneck to label noise rather than model capacity and building a VLM auto-labeling pipeline to regenerate the training set.
-  * Deployed the detector on NVIDIA Jetson Thor as an ONNX model integrated with the ZED stereo camera ROS 2 pipeline, meeting the real-time budget required for in-furrow operation.
+  * Deployed the strawberry detector on NVIDIA Jetson Thor as an ONNX model integrated with the ZED stereo camera ROS 2 pipeline, meeting the real-time budget required for in-furrow operation.
+  * Curated teleoperation data to increase the success rate of the VLA manipulation policy, analyzing episodes to identify repeated grasp attempts, irregular closures, and failed grasps, then developing a gripper-signal filter to remove them.
+  * Trained a TCN pick-moment detector to trim demonstrations and shorten policy rollouts, sweeping 25 inputs to find that end-effector tracking error, a proxy for unsensed force, cuts timing misses by 52% over a no-signal baseline.
 
 * **Graduate Researcher**, University of Minnesota \| *09.2024 - 08.2026*
   * Advisor: [Prof. Karthik Desingh](https://karthikdesingh.com/)
@@ -101,13 +103,13 @@ Experience
   * First-authored [RA-L paper (2026)](https://rpm-lab-umn.github.io/category-level-last-meter-nav/) on category-level last-meter navigation for mobile manipulation, achieving 89.42% success on unseen instances by training goal-conditioned imitation learning policies on multi-view RGB demonstrations from a single object instance, generalizing across the entire category.
   * Designed the policy architecture with a frozen DINOv2 vision encoder, language-driven SAM2 segmentation, and a score-matrix decoder that captures spatial correlation between current and goal observations for action prediction.
   * Engineered an automated data collection pipeline using AprilTag-based localization to generate expert trajectories, eliminating manual teleoperation for behavior cloning.
-  * Accelerated real-world robot learning research by designing and implementing [SpotStack](https://github.com/BenTzuHsien/SpotStack), a modular software library for perception integration, data collection, and policy deployment on Boston Dynamics Spot.
+  * Developed [SpotStack](https://github.com/BenTzuHsien/SpotStack), a modular software library wrapping the Spot SDK for perception integration, data collection, and policy deployment on Boston Dynamics Spot.
   * Built [semantic topological mapping pipelines](https://github.com/BenTzuHsien/sentmap-implementation) with vision-language foundation models for semantic-aware navigation and downstream manipulation on Boston Dynamics Spot.
 
 * **Robotics Course Developer**, University of Minnesota \| *01.2026 - 05.2026*
   * Course: *CSCI 5551 Introduction to Intelligent Robotic Systems*
   * Designed and engineered a 10-stage real-robot manipulation curriculum on a 6-DoF Lite6 arm and ZED 2i stereo camera, covering arm kinematics, frame transforms, and perception-to-manipulation learning.
-  * Enabled rapid development of vision-based manipulation pipelines by building reusable software infrastructure, including AprilTag-based camera-to-robot calibration, grasp primitives, and camera wrapper APIs.
+  * Built reusable software infrastructure for rapid development of vision-based manipulation pipelines, including AprilTag-based camera-to-robot calibration, grasp primitives, and camera wrapper APIs.
   * Implemented reference solutions for zero-shot target selection and 6D object pose estimation using SAM-based segmentation and oriented bounding box fitting on point clouds.
   * Improved usability and reproducibility by authoring comprehensive 20-page [technical documentation](/files/experiences/CSCI5551_Robot_Challenge.pdf) and [starter templates](https://github.com/BenTzuHsien/robot-manipulation-kit).
 
@@ -143,7 +145,7 @@ Experience
     </details>
 
 * **Robotics Intern**, Industrial Technology Research Institute \| *11.2022 - 02.2023*
-  * Established an autonomous grinding production line for irregularly shaped water faucets by designing force-adaptive trajectories using a robot arm and a force feedback sensor.
+  * Established an autonomous grinding production line for irregularly shaped water faucets by designing grinding trajectories for a robot arm, with a force feedback sensor maintaining constant contact force.
   * Improved on-site calibration efficiency by developing a coordinate transformation algorithm for adaptive trajectory tuning.
 
 * **Software Lead**, NYCU Autonomous Underwater Vehicle (AUV) Team \| *02.2021 - 09.2022*
