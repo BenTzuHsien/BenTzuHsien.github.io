@@ -90,11 +90,15 @@
 </url>
 <url>
 <loc>http://localhost:4000/files/CV.pdf</loc>
-<lastmod>2026-12-04T22:57:55+00:00</lastmod>
+<lastmod>2026-12-17T02:10:48+00:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/files/G4_Student_Lecture_01.pdf</loc>
 <lastmod>2025-12-31T07:44:38+00:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/files/Humanoid2026_poster.pdf</loc>
+<lastmod>2026-12-14T20:41:51+00:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/files/MWRW2025_poster.pdf</loc>
@@ -102,7 +106,7 @@
 </url>
 <url>
 <loc>http://localhost:4000/files/Resume.pdf</loc>
-<lastmod>2026-12-04T22:58:04+00:00</lastmod>
+<lastmod>2026-12-17T02:18:14+00:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/files/experiences/CSCI5551_Robot_Challenge.pdf</loc>
